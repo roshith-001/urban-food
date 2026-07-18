@@ -1,0 +1,145 @@
+
+
+body{
+
+background-color: antiquewhite;
+
+font-family: 'inter' sans-serif,
+
+}
+* {
+
+margin: 0;
+padding: 0;
+
+}
+
+
+.text{
+
+    background-color: rgb(255, 255, 255);
+    padding: 10px;
+    color: rgb(253, 143, 0);
+
+}
+
+
+button{
+margin-top: 10px;
+float: right;
+padding: 10px 20px;
+font-size: 50px;
+border: 10px;
+font-size: 15px;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+background-color: rgb(255, 255, 255);
+color:  rgb(253, 143, 0);
+
+
+
+}
+
+button:hover{
+
+
+font-size: 50px;
+text-decoration: unset;
+
+
+}
+
+.text {
+  font-family: "Dancing Script", cursive;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  
+}
+
+.mtext{
+
+font-size: 80px;
+color:  rgb(253, 143, 0);
+margin-left: 60%;
+margin-top: 80px;
+}
+
+
+
+.mtext {
+  font-family: "Galindo", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+img {
+  -webkit-mask:url(https://i.ibb.co/mBrmH0k/Mf15d.png) center/contain no-repeat;
+position: absolute;  
+top: 150px;
+
+
+}
+
+img:hover{
+
+    size: 50px;
+    de
+
+
+
+}
+
+
+span{
+
+margin-left: 920px;
+
+
+
+}
+
+
+
+
+
+.rot {
+  font-family: "Archivo Black", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+    font-size: 80px;
+  font-style: normal;
+  color: rgb(253, 143, 0);
+  font-style: italic;
+}
+
+
+.buto{
+
+
+
+margin-right: 340px;
+padding: 5px 60px;
+background-color:  rgb(253, 143, 0);
+color: aliceblue;
+font-size: 30px;
+
+
+
+}
+.buto {
+  font-family: "Sofia", cursive;
+  font-weight: 400;
+  font-style: normal;
+  border-radius: 4px;
+}
+
+.buto:hover{
+
+padding: 10px 10px;
+ text-decoration: unset;
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+font-style: oblique;
+
+
+}
+

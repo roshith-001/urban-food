@@ -1,0 +1,82 @@
+body{
+
+background-color: antiquewhite;
+
+font-family: 'inter' sans-serif,
+
+}
+* {
+
+margin: 0;
+padding: 0;
+
+}
+
+
+.text{
+
+    background-color: rgb(255, 255, 255);
+    padding: 10px;
+    color: rgb(253, 143, 0);
+
+}
+
+
+button{
+margin-top: 10px;
+float: right;
+padding: 10px 20px;
+font-size: 50px;
+border: 10px;
+font-size: 15px;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+background-color: rgb(255, 255, 255);
+color:  rgb(253, 143, 0);
+
+
+
+}
+
+button:hover{
+
+
+font-size: 50px;
+text-decoration: unset;
+
+
+}
+
+.text {
+  font-family: "Dancing Script", cursive;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  
+}
+
+.mtext{
+
+font-size: 80px;
+color:  rgb(253, 143, 0);
+margin-left: 60%;
+margin-top: 80px;
+}
+
+
+
+.mtext {
+  font-family: "Galindo", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+.product{
+
+width: 300px;
+color: aqua;
+padding: 30px 60px;
+
+
+
+}
